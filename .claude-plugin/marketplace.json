@@ -1,0 +1,29 @@
+{
+  "name": "porter-paid-media",
+  "description": "Official Porter Metrics plugins for Claude — marketing data, reports and campaign management across 25+ ad and analytics platforms.",
+  "owner": {
+    "name": "Porter Metrics Inc",
+    "url": "https://portermetrics.com"
+  },
+  "plugins": [
+    {
+      "name": "porter-paid-media",
+      "displayName": "Paid Media by Porter Metrics",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Track paid media spend across Google Ads, Meta Ads, TikTok Ads and LinkedIn Ads. Compare CPA and ROAS by channel and flag campaigns likely to exceed their monthly budget.",
+      "category": "marketing",
+      "tags": [
+        "paid-media",
+        "advertising",
+        "ppc",
+        "google-ads",
+        "meta-ads",
+        "facebook-ads"
+      ],
+      "homepage": "https://mcp.portermetrics.com/install",
+      "repository": "https://github.com/portermetrics/claude-porter-paid-media-plugin",
+      "license": "LicenseRef-Proprietary"
+    }
+  ]
+}
