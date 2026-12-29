@@ -16,7 +16,7 @@ One place for every ad budget. Claude compares Google, Meta, TikTok, LinkedIn an
 
 - **Commands:** `connect`, `performance`, `audit`, `report`, `export`, `compare-channels` and `budget-pacing`.
 - **Skills:** google ads reporting, google ads audit, google ads search terms, google ads campaign management, facebook ads reporting, facebook ads campaign builder, facebook ads campaign editing, facebook ads troubleshooting, facebook ads account audit, tiktok ads reporting, tiktok ads audit, tiktok ads campaign management, linkedin ads reporting, linkedin ads audit, linkedin ads campaign management, microsoft ads reporting, microsoft ads audit, microsoft ads campaign management and paid media comparison, and Porter setup with blends, exports and reports.
-- **From Porter's skill gallery:** `ad-creative-test-plan`, `meta-ad-library-scraper`, `meta-ads-dashboard`, `meta-ads-utm-builder`, `meta-ads-video-script-writer`, `search-terms-audit`, `google-ads-ad-relevance-audit`, `google-ads-results-scraper`, `ad-landing-page-outline-builder`, `landing-page-hero-section-writer`, `paid-media-brief-writer`.
+- **From Porter's skill gallery:** `ad-creative-test-plan`, `meta-ad-library-scraper`, `meta-ads-dashboard`, `meta-ads-utm-builder`, `search-terms-audit`, `google-ads-ad-relevance-audit`, `google-ads-results-scraper`, `paid-media-brief-writer`.
 - **Agents:** an analyst and a change reviewer. Neither of them changes anything.
 
 ## What it can do in your account
