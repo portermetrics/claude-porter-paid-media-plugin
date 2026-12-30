@@ -1,7 +1,7 @@
 {
   "name": "porter-paid-media",
   "displayName": "Paid Media by Porter Metrics",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "license": "LicenseRef-Proprietary",
   "description": "Track paid media spend across Google Ads, Meta Ads, TikTok Ads and LinkedIn Ads. Compare CPA and ROAS by channel and flag campaigns likely to exceed their monthly budget.",
   "author": {
